@@ -1,0 +1,145 @@
+
+Course: CSBP112 Introduction to Programming
+Credits: 3
+Prerequisites: None
+Description: An introductory course in programming concepts and techniques, focusing on problem-solving and algorithm development.
+
+Course: CSBP119 Algorithms and Problem Solving
+Credits: 3
+Prerequisites: CSBP112
+Description: Covers fundamental algorithms, data structures, and problem-solving strategies in computer science.
+
+Course: CSBP121 Programming Lab I
+Credits: 1
+Prerequisites: CSBP112
+Description: Practical lab sessions to reinforce programming concepts and techniques.
+
+Course: CSBP123 Introduction to Programming (Alternative)
+Credits: 3
+Prerequisites: None
+Description: An alternative introductory course to programming, focusing on basic concepts and syntax.
+
+Course: CSBP219 Object Oriented Programming
+Credits: 3
+Prerequisites: CSBP119
+Description: Introduces object-oriented programming principles, including classes, objects, inheritance, and polymorphism.
+
+Course: CSBP221 Programming Lab II
+Credits: 1
+Prerequisites: CSBP219
+Description: Lab sessions focusing on object-oriented programming techniques and their applications.
+
+Course: CSBP224 Introduction to Data Science
+Credits: 3
+Prerequisites: None
+Description: An introduction to data science concepts, including data collection, analysis, and visualization.
+
+Course: CSBP301 Artificial Intelligence
+Credits: 3
+Prerequisites: CSBP119
+Description: Explores the fundamentals of artificial intelligence, including search algorithms, knowledge representation, and machine learning.
+
+Course: CSBP315 Operating Systems Fundamentals
+Credits: 3
+Prerequisites: CSBP119
+Description: Covers the basic concepts and components of operating systems, including processes, memory management, and file systems.
+
+Course: CSBP316 Human Computer Interaction
+Credits: 3
+Prerequisites: CSBP119
+Description: Focuses on the design and evaluation of user interfaces, emphasizing usability and user experience.
+
+Course: CSBP319 Data Structures
+Credits: 3
+Prerequisites: CSBP119
+Description: Introduces data structures such as arrays, linked lists, stacks, queues, and trees, and their applications.
+
+Course: CSBP320 Data Mining
+Credits: 3
+Prerequisites: CSBP119
+Description: Covers techniques for discovering patterns and knowledge from large datasets.
+
+Course: CSBP323 Data Structures and Algorithms
+Credits: 3
+Prerequisites: CSBP319
+Description: Advanced study of data structures and algorithms, focusing on efficiency and optimization.
+
+Course: CSBP340 Database Systems
+Credits: 3
+Prerequisites: CSBP119
+Description: Introduces database design, querying, and management using relational databases.
+
+Course: CSBP341 Data Management and Organization
+Credits: 3
+Prerequisites: CSBP340
+Description: Explores advanced topics in data management, including indexing, normalization, and transaction processing.
+
+Course: CSBP400 Modeling & Simulation
+Credits: 3
+Prerequisites: CSBP119
+Description: Covers techniques for modeling and simulating complex systems and processes.
+
+Course: CSBP411 Machine Learning
+Credits: 3
+Prerequisites: CSBP301
+Description: Introduces machine learning algorithms and their applications in various domains.
+
+Course: CSBP421 Smart Computer Graphics
+Credits: 3
+Prerequisites: CSBP320, CSBP340
+Description: Focuses on advanced computer graphics techniques, including 3D modeling and rendering.
+
+Course: CSBP431 Bioinformatics
+Credits: 3
+Prerequisites: CSBP301
+Description: Applies computational techniques to analyze biological data, such as DNA sequences.
+
+Course: CSBP441 Applied Computer Vision
+Credits: 3
+Prerequisites: CSBP301
+Description: Explores techniques in computer vision, including image processing and object recognition.
+
+Course: CSBP461 Internet Computing
+Credits: 3
+Prerequisites: CSBP340
+Description: Covers technologies and protocols for developing and deploying web-based applications.
+
+Course: CSBP475 Advanced Topics in Data Science
+Credits: 3
+Prerequisites: CSBP320
+Description: Explores advanced concepts and techniques in data science, including big data analytics.
+
+Course: CSBP476 Robotics and Intelligent Systems
+Credits: 3
+Prerequisites: CSBP301
+Description: Introduces robotics concepts and intelligent systems, including sensors and actuators.
+
+Course: CSBP477 Natural Language Processing
+Credits: 3
+Prerequisites: CSBP301
+Description: Covers techniques for processing and analyzing human language data.
+
+Course: CSBP483 Mobile Web Content and Development
+Credits: 3
+Prerequisites: CSBP340
+Description: Focuses on developing mobile web applications and optimizing content for mobile devices.
+
+Course: CSBP487 Computer Animation and Visualization
+Credits: 3
+Prerequisites: CSBP421
+Description: Explores techniques in computer animation and visualization for various applications.
+
+Course: CSBP491 Computational Intelligence for Data Management
+Credits: 3
+Prerequisites: CSBP411
+Description: Applies computational intelligence techniques to manage and analyze complex data.
+
+Course: CSBP495 Internship
+Credits: 3
+Prerequisites: Senior standing
+Description: Provides practical experience in a professional computing environment.
+
+Course: CSBP499 Special Topics in Computer Science
+Credits: 3
+Prerequisites: Varies
+Description: Covers emerging topics and advanced concepts in computer science.
