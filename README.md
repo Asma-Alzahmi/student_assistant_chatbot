@@ -11,7 +11,6 @@ A retrieval-augmented Streamlit chatbot that answers UAEU Computer Science cours
 - Sentence Transformers embeddings
 - Ollama
 
-![Demo](./demo.png)
 
 ## Install and run locally
 
